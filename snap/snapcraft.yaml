@@ -21,7 +21,7 @@ description: |
 license: MIT
 grade: stable
 confinement: strict
-website: https://github.com/ashuttl/linecast
+website: https://ashuttleworth.com/linecast/
 source-code:
   - https://github.com/ashuttl/linecast
   - https://github.com/sidalit/linecast-snap
