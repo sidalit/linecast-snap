@@ -9,15 +9,23 @@ description: |
   phase, a planetarium, and street and terrain maps with directions. It needs
   no accounts or API keys, and colors follow your terminal theme.
 
-  **Examples**
+  **Getting started**
+
+  Choose a view:
 
      linecast weather --location "quebec"
      linecast radar
      linecast moon
      linecast maps --from "portland, maine" --to "portland head light"
 
-  Without a saved location, linecast guesses your location from your IP
-  address. Save one with: linecast location set "Portland, Maine"
+  Without a saved location, linecast guesses it from your IP address. To save
+  one:
+
+     linecast location set "Portland, Maine"
+
+  **Access**
+
+  linecast only uses the network. It cannot read your files.
 license: MIT
 grade: stable
 confinement: strict
